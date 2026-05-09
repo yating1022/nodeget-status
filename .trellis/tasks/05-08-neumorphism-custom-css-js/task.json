@@ -1,0 +1,53 @@
+{
+  "id": "neumorphism-custom-css-js",
+  "name": "neumorphism-custom-css-js",
+  "title": "Neumorphism 风格前端改造（仅 custom.css / custom.js）",
+  "description": "## 任务目标\n将 NodeGet StatusShow 前端页面改造为 Neumorphism (Soft UI) 风格。\n\n## 核心约束（不可违反）\n- **只允许修改以下两个文件**：\n  - \n  - \n- **不允许修改任何其他文件**（包括 src/ 下的组件、global.css、index.html 等）\n- **可以阅读所有代码**来理解结构和类名\n\n## 设计规范来源\n参考根目录  中的 Neumorphism Design System：\n- 基色 ，双色 rgba 阴影\n- 圆角 32px (容器) / 16px (按钮/小元素)\n- 字体：Plus Jakarta Sans + DM Sans\n- 紫色强调色 \n- 300ms 过渡动画，微交互\n- 深度 Inset/Extruded 阴影效果\n- 响应式支持\n\n## 实现策略\n通过 CSS 覆盖 + JS 辅助的方式：\n1. custom.css: 覆盖 Tailwind CSS 变量（:root 和 .dark），覆盖 card、button、input 等组件样式，添加 Neumorphism 阴影、圆角、字体\n2. custom.js: 如需要，动态添加字体链接、处理暗色模式适配\n\n## 验收标准\n- 页面整体呈现 Neumorphism 风格\n- 卡片有 Extruded 阴影效果\n- 按钮有按压反馈（Inset）\n- 暗色模式也能正常适配\n- 响应式布局正常",
+  "status": "planning",
+  "dev_type": "agent",
+  "scope": null,
+  "package": null,
+  "priority": "P1",
+  "creator": "C8633",
+  "assignee": "C8633",
+  "createdAt": "2026-05-08",
+  "completedAt": null,
+  "branch": null,
+  "base_branch": "main",
+  "worktree_path": null,
+  "current_phase": 0,
+  "next_action": [
+    {
+      "phase": 1,
+      "action": "brainstorm"
+    },
+    {
+      "phase": 2,
+      "action": "research"
+    },
+    {
+      "phase": 3,
+      "action": "implement"
+    },
+    {
+      "phase": 4,
+      "action": "check"
+    },
+    {
+      "phase": 5,
+      "action": "update-spec"
+    },
+    {
+      "phase": 6,
+      "action": "record-session"
+    }
+  ],
+  "commit": null,
+  "pr_url": null,
+  "subtasks": [],
+  "children": [],
+  "parent": null,
+  "relatedFiles": [],
+  "notes": "",
+  "meta": {}
+}
